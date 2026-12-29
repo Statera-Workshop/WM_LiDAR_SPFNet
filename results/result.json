@@ -1,0 +1,17 @@
+{
+ "name": "seq4_spfnet",
+ "group": "P4_SEQ",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than repeating the last scan",
+ "metric": "val range error in m, 0.5-2 s ahead (lower is better)",
+ "value": 2.7297,
+ "chance": 1.7162,
+ "first10_loss": 0.56815,
+ "last10_loss": 0.10299,
+ "gpu_h": 0.042,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 21:51",
+ "notes": "SPFNet (Weng et al. 2020): range-map encoder, LSTM over the past, decoder of the future range maps and masks; per step [2.528, 2.646, 2.798, 2.947], reference [1.374, 1.69, 1.851, 1.951]; 976 train / 484 val windows, 12000 steps, batch 16; peak VRAM 1.2 GiB; seed 777"
+}
